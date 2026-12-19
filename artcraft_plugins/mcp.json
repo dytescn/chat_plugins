@@ -1,0 +1,53 @@
+{
+  "tools": [
+    {
+      "name": "artcraft_plugins",
+      "uuid": "7dad85cf-ed22-4750-b98d-eb11646b4877:artcraft_plugins",
+      "ffi_symbol": "post_chat",
+      "title": "ArtCraft 设计软件 CLI 调用",
+      "description": "识别 DeckCraft / CADCraft / DesignCraft / EffectCraft / FilmCraft / PDFCraft / PhotoCraft / VectorCraft 关键词：要求命令列表时调用对应 <name>-cli 的 commands（PDFCraft 为 tools）；查看文件信息时调用 info 子命令；其它情况返回软件 CLI 能力概览。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "用户输入（包含软件名或文件扩展名）；与 input / messages / keyword 至少提供一个有效内容。"
+          },
+          "keyword": {
+            "type": "string",
+            "description": "chat_plugins 阶段检索关键词。"
+          }
+        },
+        "required": ["prompt"]
+      },
+      "inputExample": {
+        "prompt": "DeckCraft 有哪些命令"
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "code": { "type": "integer" },
+          "data": {
+            "type": "object",
+            "properties": {
+              "content": { "type": "string", "description": "反馈内容；无法识别时为空串" },
+              "input": { "type": "string", "description": "实际使用的输入" }
+            },
+            "required": ["content", "input"]
+          },
+          "msg": { "type": "string" }
+        },
+        "required": ["code", "data", "msg"]
+      },
+      "outputExample": {
+        "code": 0,
+        "data": {
+          "content": "DeckCraft 命令列表（deckcraft-cli.exe commands，共 42 行）：\nfile.new — New Presentation: …",
+          "input": "DeckCraft 有哪些命令"
+        },
+        "msg": "success"
+      },
+      "use_ai": 0
+    }
+  ]
+}

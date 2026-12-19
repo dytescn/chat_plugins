@@ -25,11 +25,12 @@ pub fn pick_input(req: &ChatReq) -> Option<String> {
         .map(str::to_string)
 }
 
-/// 测试实现：prompts 为关键字，outputs 为内容。
+/// 将用户输入作为检索关键字与插件输入透传，交给 chat_plugins 阶段向量检索插件。
 pub fn think(input: &str) -> Value {
+    let text = input.trim();
     json!({
-        "prompts": ["问候"],
-        "outputs": [format!("测试{}", input)],
+        "prompts": [text],
+        "outputs": [text],
     })
 }
 
@@ -85,9 +86,9 @@ mod tests {
     }
 
     #[test]
-    fn returns_greeting_and_test_content() {
-        let data = think("你好");
-        assert_eq!(data["prompts"], json!(["问候"]));
-        assert_eq!(data["outputs"], json!(["测试你好"]));
+    fn echoes_input_as_prompts_and_outputs() {
+        let data = think("把标题改成 玉门油田");
+        assert_eq!(data["prompts"], json!(["把标题改成 玉门油田"]));
+        assert_eq!(data["outputs"], json!(["把标题改成 玉门油田"]));
     }
 }

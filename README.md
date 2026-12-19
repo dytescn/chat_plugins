@@ -22,6 +22,8 @@ Piksel 的 AI 对话插件集合。除 `think_base/`、`reply_base/` 资源包�
 | `think_base_call/` | `think_base_call` | `/think_base_call` | `think_base_call.dll` / `.dylib` / `.so` | 无（骨架） |
 | `chat_plugins_base/` | `chat_plugins_base` | `/chat_plugins_base` | `chat_plugins_base.dll` / `.dylib` / `.so` | 无 |
 | `reply_base_call/` | `reply_base_call` | `/reply_base_call` | `reply_base_call.dll` / `.dylib` / `.so` | 无（骨架） |
+| `project_plugins/` | `project_plugins` | `/project_plugins` | `project_plugins.dll` / `.dylib` / `.so` | 无 |
+| `artcraft_plugins/` | `artcraft_plugins` | `/artcraft_plugins` | `artcraft_plugins.dll` / `.dylib` / `.so` | 无 |
 | `think_base/` | `think_base` | 无（资源包） | 仅 `skills/`、`prompts.json` | 无 |
 | `reply_base/` | `reply_base` | 无（资源包） | 仅 `skills/`、`prompts.json` | 无 |
 
@@ -146,6 +148,8 @@ chat_plugins/
 ├── think_base_call/      # think 阶段基础调用插件（骨架）
 ├── chat_plugins_base/    # 插件阶段基础能力插件
 ├── reply_base_call/      # reply 阶段基础调用插件（骨架）
+├── project_plugins/      # workspace 项目/设计文件对话插件（开始编辑文件等反馈优化）
+├── artcraft_plugins/     # ArtCraft 系设计软件 CLI 调用插件（DeckCraft / CADCraft / … 的 commands / info）
 ├── think_base/           # think 阶段资源包（skills + prompts.json）
 ├── reply_base/           # reply 阶段资源包（skills + prompts.json）
 ├── ts/                   # Deno FFI 测试脚本与任务配置（deno.json）

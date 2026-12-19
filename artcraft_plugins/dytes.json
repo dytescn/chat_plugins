@@ -1,0 +1,58 @@
+{
+  "name": "artcraft_plugins",
+  "uuid": "7dad85cf-ed22-4750-b98d-eb11646b4877",
+  "version": "0.1.3",
+  "description": "ArtCraft 系设计软件（DeckCraft / CADCraft / DesignCraft / EffectCraft / FilmCraft / PDFCraft / PhotoCraft / VectorCraft）CLI 调用插件：按用户提到的软件关键词调用其 <name>-cli 接口（commands / info）返回命令列表与文件信息",
+  "keywords": [
+    "artcraft",
+    "deckcraft",
+    "cadcraft",
+    "designcraft",
+    "effectcraft",
+    "filmcraft",
+    "pdfcraft",
+    "photocraft",
+    "vectorcraft",
+    "chat"
+  ],
+  "author": "funxdata",
+  "type": "design_plugins",
+  "plugins_type": "chat_plugins",
+  "target": "common",
+  "targets": [
+    "common"
+  ],
+  "use_ai": false,
+  "license": "MIT",
+  "mcp": "mcp.json",
+  "exports": {
+    "./target/release/artcraft_plugins.dll": "artcraft_plugins.dll",
+    "./prompts.json": "prompts.json",
+    "./taskflow.json": "taskflow.json",
+    "./mcp.json": "mcp.json",
+    "./skills/artcraft_plugins.md": "artcraft_plugins.md"
+  },
+  "platform-exports": {
+    "windows": {
+      "./target/release/artcraft_plugins.dll": "artcraft_plugins.dll",
+      "./prompts.json": "prompts.json",
+      "./taskflow.json": "taskflow.json",
+      "./mcp.json": "mcp.json",
+      "./skills/artcraft_plugins.md": "artcraft_plugins.md"
+    },
+    "linux": {
+      "./target/release/libartcraft_plugins.so": "artcraft_plugins.so",
+      "./prompts.json": "prompts.json",
+      "./taskflow.json": "taskflow.json",
+      "./mcp.json": "mcp.json",
+      "./skills/artcraft_plugins.md": "artcraft_plugins.md"
+    },
+    "macos": {
+      "./target/release/libartcraft_plugins.dylib": "artcraft_plugins.dylib",
+      "./prompts.json": "prompts.json",
+      "./taskflow.json": "taskflow.json",
+      "./mcp.json": "mcp.json",
+      "./skills/artcraft_plugins.md": "artcraft_plugins.md"
+    }
+  }
+}

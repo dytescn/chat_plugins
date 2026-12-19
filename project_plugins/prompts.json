@@ -1,0 +1,68 @@
+{
+  "prompts": [
+    {
+      "id": "project_plugins_edit_file",
+      "name": "开始编辑设计文件",
+      "content": "开始编辑 文件了|开始编辑|编辑设计文件|设计文件 编辑|文件了。",
+      "category": "project",
+      "sort": 10,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_design_file",
+      "name": "设计文件与项目文件",
+      "content": "设计文件|项目设计文件|设计文件列表|项目文件|查看设计文件",
+      "category": "project",
+      "sort": 20,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_file_types",
+      "name": "设计文件类型",
+      "content": "pptx|dxf|svg|pdf|pcraft|deckcraft|designcraft|ecproj|fcproj|开始编辑文件",
+      "category": "project",
+      "sort": 30,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_material",
+      "name": "文件图片作为素材",
+      "content": "将文件中的图片|图片作为素材|放到素材库|图片放到素材库中|文件中的图片|图片素材|导入素材库",
+      "category": "project",
+      "sort": 40,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_current_file",
+      "name": "当前打开的这个文件",
+      "content": "当前打开的这个文件|当前打开的文件|当前打开这个文件|当前文件|这个设计文件",
+      "category": "project",
+      "sort": 50,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_edit_file_types_a",
+      "name": "开始编辑设计软件文件（DeckCraft / DesignCraft / CADCraft）",
+      "content": "开始编辑 deckcraft 文件了。|开始编辑 designcraft 文件了。|开始编辑 cadcraft 文件了。",
+      "category": "project",
+      "sort": 60,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_edit_file_types_b",
+      "name": "开始编辑设计软件文件（EffectCraft / FilmCraft / PDFCraft）",
+      "content": "开始编辑 effectcraft 文件了。|开始编辑 filmcraft 文件了。|开始编辑 pdfcraft 文件了。",
+      "category": "project",
+      "sort": 61,
+      "is_enabled": 1
+    },
+    {
+      "id": "project_plugins_edit_file_types_c",
+      "name": "开始编辑设计软件文件（PhotoCraft / VectorCraft）",
+      "content": "开始编辑 photocraft 文件了。|开始编辑 vectorcraft 文件了。",
+      "category": "project",
+      "sort": 62,
+      "is_enabled": 1
+    }
+  ]
+}

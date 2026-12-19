@@ -1,0 +1,8 @@
+[
+  {
+    "plugin_uuid": "543618dc-f761-443b-bd8d-e0148a3d0869",
+    "plugin_name": "project_plugins",
+    "desc": "识别「开始编辑 <设计文件> 文件了。」「当前打开的这个文件」「将文件中的图片，作为素材，放到素材库中。」等设计文件对话，结合对话 uuid（文件 fuid）与 workspace_lib 返回文件详情、上下文确认与图片素材入库结果",
+    "ffi_symbol": "post_chat"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "prompts": [
+    {
+      "id": "artcraft_plugins_deckcraft",
+      "name": "DeckCraft 演示文稿",
+      "content": "DeckCraft 有哪些命令|DeckCraft 命令列表|DeckCraft 帮助|deckcraft-cli 命令|deckcraft 命令",
+      "category": "artcraft",
+      "sort": 10,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_cadcraft",
+      "name": "CADCraft 图纸",
+      "content": "CADCraft 有哪些命令|CADCraft 命令列表|CADCraft 帮助|cadcraft-cli 命令|cadcraft 命令",
+      "category": "artcraft",
+      "sort": 20,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_designcraft",
+      "name": "DesignCraft 排版",
+      "content": "DesignCraft 有哪些命令|DesignCraft 命令列表|DesignCraft 帮助|designcraft-cli 命令|designcraft 命令",
+      "category": "artcraft",
+      "sort": 30,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_effectcraft",
+      "name": "EffectCraft 特效",
+      "content": "EffectCraft 有哪些命令|EffectCraft 命令列表|EffectCraft 帮助|effectcraft-cli 命令|effectcraft 命令",
+      "category": "artcraft",
+      "sort": 40,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_filmcraft",
+      "name": "FilmCraft 剪辑",
+      "content": "FilmCraft 有哪些命令|FilmCraft 命令列表|FilmCraft 帮助|filmcraft-cli 命令|filmcraft 命令",
+      "category": "artcraft",
+      "sort": 50,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_pdfcraft",
+      "name": "PDFCraft PDF 工具",
+      "content": "PDFCraft 有哪些命令|PDFCraft 命令列表|PDFCraft 帮助|pdfcraft-cli 命令|pdfcraft 命令",
+      "category": "artcraft",
+      "sort": 60,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_photocraft",
+      "name": "PhotoCraft 图片编辑",
+      "content": "PhotoCraft 有哪些命令|PhotoCraft 命令列表|PhotoCraft 帮助|photocraft-cli 命令|photocraft 命令",
+      "category": "artcraft",
+      "sort": 70,
+      "is_enabled": 1
+    },
+    {
+      "id": "artcraft_plugins_vectorcraft",
+      "name": "VectorCraft 矢量图",
+      "content": "VectorCraft 有哪些命令|VectorCraft 命令列表|VectorCraft 帮助|vectorcraft-cli 命令|vectorcraft 命令",
+      "category": "artcraft",
+      "sort": 80,
+      "is_enabled": 1
+    }
+  ]
+}

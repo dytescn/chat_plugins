@@ -28,4 +28,7 @@
 - 真实 API Key 只写入本地 `info.db`，不进入 README、脚本或提交；
 - 本地运行产物（`.dytes/`、`target/`、`deno.lock`）不入库；
 - 新增插件时同步更新根 README、`dytes.json` 和本文档索引；
-- 与 `chatllm` 的边界保持清晰：本仓库负责模型生成，不写对话数据库。
+- 与 `chatllm` 的边界保持清晰：本仓库负责模型生成，不写对话数据库；
+- **AI 对话逻辑修改优先落在插件**：任何和 AI 对话相关的逻辑需要修改时，尽量在 `chat_plugins` 插件侧实现，**不要修改 `chatllm` 的工作逻辑**；
+- **插件内容字段职责**：`dytes.json` 的 `description`（介绍）用于 kv 检索、更容易被搜索到；`mcp.json` 是接口规范；`skills/*.md` 是 Markdown 文档内容；
+- **插件调用与 AI 对话**：调用对应插件时，如果该插件有对应 `skills`，先创建（或复用已有）AI 对话并把 `skills` 文档内容写入；后续调用该插件时复用对应的对话。

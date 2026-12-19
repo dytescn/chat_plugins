@@ -1,0 +1,48 @@
+{
+  "name": "project_plugins",
+  "uuid": "543618dc-f761-443b-bd8d-e0148a3d0869",
+  "version": "0.2.3",
+  "description": "workspace 项目/设计文件对话插件：识别「开始编辑 <文件> 文件了。」「当前打开的这个文件」「将文件中的图片，作为素材，放到素材库中。」等设计文件对话，结合对话 uuid（= 文件 fuid）与 design_files / design_types 信息返回反馈，并可把文件中的图片导入素材库",
+  "keywords": [
+    "project",
+    "workspace",
+    "design_file",
+    "chat"
+  ],
+  "author": "funxdata",
+  "type": "design_plugins",
+  "plugins_type": "chat_plugins",
+  "target": "common",
+  "targets": [
+    "common"
+  ],
+  "use_ai": false,
+  "license": "MIT",
+  "exports": {
+    "./target/release/project_plugins.dll": "project_plugins.dll",
+    "./prompts.json": "prompts.json",
+    "./taskflow.json": "taskflow.json",
+    "./mcp.json": "mcp.json"
+  },
+  "platform-exports": {
+    "windows": {
+      "./target/release/project_plugins.dll": "project_plugins.dll",
+      "./prompts.json": "prompts.json",
+      "./taskflow.json": "taskflow.json",
+      "./mcp.json": "mcp.json"
+    },
+    "linux": {
+      "./target/release/libproject_plugins.so": "project_plugins.so",
+      "./prompts.json": "prompts.json",
+      "./taskflow.json": "taskflow.json",
+      "./mcp.json": "mcp.json"
+    },
+    "macos": {
+      "./target/release/libproject_plugins.dylib": "project_plugins.dylib",
+      "./prompts.json": "prompts.json",
+      "./taskflow.json": "taskflow.json",
+      "./mcp.json": "mcp.json"
+    }
+  },
+  "mcp": "mcp.json"
+}

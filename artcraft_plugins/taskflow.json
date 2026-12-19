@@ -1,0 +1,8 @@
+[
+  {
+    "plugin_uuid": "7dad85cf-ed22-4750-b98d-eb11646b4877",
+    "plugin_name": "artcraft_plugins",
+    "desc": "ArtCraft 系设计软件 CLI 调用：识别 DeckCraft / CADCraft / DesignCraft / EffectCraft / FilmCraft / PDFCraft / PhotoCraft / VectorCraft 关键词，调用对应 <name>-cli 的 commands / info 接口返回命令列表与文件信息",
+    "ffi_symbol": "post_chat"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "tools": [
+    {
+      "name": "project_plugins",
+      "uuid": "543618dc-f761-443b-bd8d-e0148a3d0869:project_plugins",
+      "ffi_symbol": "post_chat",
+      "title": "workspace 项目 / 设计文件对话",
+      "description": "识别设计文件对话：「开始编辑 <文件> 文件了。」返回文件详情；「当前打开的这个文件」按对话 uuid（= 文件 fuid）确认当前文件；「将文件中的图片，作为素材，放到素材库中。」提取关联文件（pptx 等 zip 容器）中的图片入素材库；「设计文件列表」返回 workspace 设计文件概览。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "用户输入；与 input / messages / keyword 至少提供一个有效内容。"
+          },
+          "keyword": {
+            "type": "string",
+            "description": "chat_plugins 阶段检索关键词。"
+          },
+          "uuid": {
+            "type": "string",
+            "description": "当前对话 uuid（workspace 设计文件对话中即该文件的 fuid）。"
+          },
+          "limit": {
+            "type": "integer",
+            "description": "可选：限制文件图片入素材库的数量（调试 / 测试用）。"
+          }
+        },
+        "required": ["prompt"]
+      },
+      "inputExample": {
+        "prompt": "将文件中的图片，作为素材，放到素材库中。",
+        "uuid": "d3f49bc5-a358-47ef-8b5b-51b289c84a42"
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "code": { "type": "integer" },
+          "data": {
+            "type": "object",
+            "properties": {
+              "content": { "type": "string", "description": "反馈内容；无法识别时为空串" },
+              "input": { "type": "string", "description": "实际使用的输入" }
+            },
+            "required": ["content", "input"]
+          },
+          "msg": { "type": "string" }
+        },
+        "required": ["code", "data", "msg"]
+      },
+      "outputExample": {
+        "code": 0,
+        "data": {
+          "content": "已定位 workspace 设计文件：技术卡片20261120_中石油风格美化版.pptx\n- 类型：deckcraft\n- 最新版本：v1797661106\n- 文件存储编号（fuid）：d3f49bc5-a358-47ef-8b5b-51b289c84a42",
+          "input": "开始编辑 技术卡片20261120_中石油风格美化版.pptx 文件了。"
+        },
+        "msg": "success"
+      },
+      "use_ai": 0
+    }
+  ]
+}

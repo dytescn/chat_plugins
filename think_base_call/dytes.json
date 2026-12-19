@@ -1,8 +1,8 @@
 {
   "name": "think_base_call",
   "uuid": "c3b8f1d4-6e2a-4f7b-8d91-5a0c7e3b2f46",
-  "version": "0.1.4",
-  "description": "think 阶段的基础调用插件",
+  "version": "0.1.5",
+  "description": "think 阶段的基础调用插件：把用户输入作为检索关键字与插件输入透传，供 chat_plugins 阶段检索插件",
   "keywords": [
     "chat",
     "think",
